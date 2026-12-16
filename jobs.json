@@ -1,0 +1,74 @@
+[
+  {
+    "company": "NovaTech Solutions",
+    "title": "Python Backend Developer",
+    "location": "Bangalore",
+    "job_type": "Full-time",
+    "salary": "6-10 LPA",
+    "min_years": 1,
+    "education": "Bachelor's",
+    "description": "Build REST APIs and microservices with Python, Flask or Django, SQL databases and Docker.",
+    "required": [
+      "python",
+      "flask",
+      "sql",
+      "rest api",
+      "git"
+    ],
+    "preferred": [
+      "docker",
+      "postgresql",
+      "microservices"
+    ],
+    "id": "b2ca0da4",
+    "posted": "2026-12-15"
+  },
+  {
+    "company": "DataSphere Analytics",
+    "title": "Data Scientist",
+    "location": "Remote",
+    "job_type": "Full-time",
+    "salary": "8-14 LPA",
+    "min_years": 1,
+    "education": "Bachelor's",
+    "description": "Develop machine learning models, run experiments and present insights with data visualization.",
+    "required": [
+      "python",
+      "machine learning",
+      "pandas",
+      "scikit-learn",
+      "statistics"
+    ],
+    "preferred": [
+      "sql",
+      "deep learning",
+      "tableau"
+    ],
+    "id": "ad54d187",
+    "posted": "2026-12-15"
+  },
+  {
+    "company": "CloudNest",
+    "title": "DevOps Engineer",
+    "location": "Hyderabad",
+    "job_type": "Full-time",
+    "salary": "9-15 LPA",
+    "min_years": 2,
+    "education": "Bachelor's",
+    "description": "Automate CI/CD pipelines, manage containers and cloud infrastructure on AWS.",
+    "required": [
+      "docker",
+      "kubernetes",
+      "ci/cd",
+      "linux",
+      "aws"
+    ],
+    "preferred": [
+      "terraform",
+      "jenkins",
+      "bash"
+    ],
+    "id": "57f8c588",
+    "posted": "2026-12-15"
+  }
+]
