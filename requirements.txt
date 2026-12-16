@@ -1,7 +1,7 @@
 streamlit
 fastapi
 uvicorn
-ploty
+plotly
 scikit-learn
 pandas
 numpy
